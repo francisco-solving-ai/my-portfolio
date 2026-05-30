@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Francisco Pautt Guzmán — Software Engineer specializing in JavaScript, React, and Node.js. Builder of ShowMe, the AI-powered in-app assistant by Solving.AI.">
+  <title>Francisco Pautt Guzmán · Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=IBM+Plex+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-logo" href="#top">FP<span class="nav-logo-dot">.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#showme">ShowMe</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">Software Engineer · 4+ Years</p>
+          <h1 id="hero-heading" class="hero-title">
+            Francisco Pautt<br>
+            <em>Guzmán</em>
+          </h1>
+          <p class="hero-lead">
+            I build scalable web applications with JavaScript, React, and Node.js —
+            turning complex product ideas into polished, user-centered experiences.
+          </p>
+          <div class="hero-actions">
+            <a href="#showme" class="btn btn-primary">View my work</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" data-delay="200">
+          <div class="code-window">
+            <div class="code-window-bar">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="code-window-title">engineer.ts</span>
+            </div>
+            <pre class="code-window-body"><code><span class="tok-keyword">const</span> <span class="tok-name">francisco</span> = {
+  <span class="tok-prop">role</span>: <span class="tok-string">"Software Engineer"</span>,
+  <span class="tok-prop">experience</span>: <span class="tok-number">4</span> + <span class="tok-string">" years"</span>,
+  <span class="tok-prop">stack</span>: [<span class="tok-string">"JavaScript"</span>, <span class="tok-string">"React"</span>, <span class="tok-string">"Node.js"</span>],
+  <span class="tok-prop">focus</span>: <span class="tok-string">"Web Technologies"</span>,
+  <span class="tok-prop">currentProject</span>: <span class="tok-string">"ShowMe @ Solving.AI"</span>,
+  <span class="tok-prop">build</span>(<span class="tok-param">product</span>) {
+    <span class="tok-keyword">return</span> product.<span class="tok-fn">ship</span>({ quality: <span class="tok-string">"high"</span> });
+  }
+};</code></pre>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero-scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-label reveal">About</div>
+        <div class="about-grid">
+          <h2 id="about-heading" class="section-title reveal">Building products that<br>people actually use</h2>
+          <div class="about-text reveal" data-delay="150">
+            <p>
+              I'm a software engineer with over four years of experience crafting
+              modern web applications. I specialize in the JavaScript ecosystem —
+              from interactive frontends with React to robust backends with Node.js.
+            </p>
+            <p>
+              My work sits at the intersection of clean architecture and thoughtful
+              user experience. I care about writing maintainable code, shipping
+              reliably, and collaborating with teams to solve real product problems.
+            </p>
+            <p>
+              Currently, I'm contributing to <strong>ShowMe</strong> at
+              <a href="https://www.solving.ai/" target="_blank" rel="noopener noreferrer">Solving.AI</a> —
+              an AI-powered in-app assistant that helps SaaS companies onboard users
+              faster and reduce support overhead.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-label reveal">Expertise</div>
+        <h2 id="skills-heading" class="section-title reveal">Technologies I work with</h2>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">{ }</div>
+            <h3>JavaScript / TypeScript</h3>
+            <p>Modern ES6+, async patterns, type-safe applications, and performance-conscious client-side logic.</p>
+          </article>
+          <article class="skill-card reveal" data-delay="100">
+            <div class="skill-icon" aria-hidden="true">⚛</div>
+            <h3>React</h3>
+            <p>Component architecture, state management, hooks, and building responsive, accessible UIs at scale.</p>
+          </article>
+          <article class="skill-card reveal" data-delay="200">
+            <div class="skill-icon" aria-hidden="true">⬡</div>
+            <h3>Node.js</h3>
+            <p>RESTful APIs, server-side rendering, authentication flows, and backend services that power web products.</p>
+          </article>
+          <article class="skill-card reveal" data-delay="300">
+            <div class="skill-icon" aria-hidden="true">◈</div>
+            <h3>Web Platform</h3>
+            <p>HTML, CSS, responsive design, browser APIs, and the full stack of tools that make the web work.</p>
+          </article>
+        </div>
+        <div class="tech-tags reveal" data-delay="400">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>Git</span>
+          <span>REST APIs</span>
+          <span>Responsive Design</span>
+          <span>Agile</span>
+          <span>CI/CD</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project: ShowMe -->
+    <section class="section showme" id="showme" aria-labelledby="showme-heading">
+      <div class="container">
+        <div class="showme-header">
+          <div>
+            <div class="section-label reveal">Featured Project</div>
+            <h2 id="showme-heading" class="section-title reveal">ShowMe by Solving.AI</h2>
+          </div>
+          <div class="showme-links reveal" data-delay="100">
+            <a href="https://www.solving.ai/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              solving.ai ↗
+            </a>
+            <a href="https://showme.solving.ai/showme" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Live product ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="showme-hero-card reveal" data-delay="150">
+          <div class="showme-hero-content">
+            <p class="showme-tagline">AI-Powered In-App Assistant</p>
+            <h3>Grow product usage with your own In-App Copilot</h3>
+            <p>
+              ShowMe gives every user their own customer success manager — guiding them
+              through onboarding, helping them adopt key features, and keeping them engaged
+              so they get stickier and expand faster.
+            </p>
+          </div>
+          <div class="showme-stats">
+            <div class="stat">
+              <span class="stat-value">3×</span>
+              <span class="stat-label">Faster Onboarding</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">110%</span>
+              <span class="stat-label">Net Revenue Retention</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">15 min</span>
+              <span class="stat-label">Setup Time</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="showme-features">
+          <article class="feature-card reveal">
+            <span class="feature-num">01</span>
+            <h4>Real-Time Context Awareness</h4>
+            <p>ShowMe sees what users see and understands page context, delivering accurate, screen-aware answers without guesswork.</p>
+          </article>
+          <article class="feature-card reveal" data-delay="100">
+            <span class="feature-num">02</span>
+            <h4>In-App Walkthroughs</h4>
+            <p>Guides users through complex workflows with AI-powered step-by-step instructions, right inside the product.</p>
+          </article>
+          <article class="feature-card reveal" data-delay="200">
+            <span class="feature-num">03</span>
+            <h4>Train AI Directly In-App</h4>
+            <p>Fill documentation gaps by teaching the AI directly in your product — no perfect docs required.</p>
+          </article>
+          <article class="feature-card reveal" data-delay="300">
+            <span class="feature-num">04</span>
+            <h4>Smart Suggestions</h4>
+            <p>Proactively suggests next steps and best practices based on user behavior and product context.</p>
+          </article>
+        </div>
+
+        <div class="showme-role reveal" data-delay="200">
+          <h3>My contribution</h3>
+          <p>
+            As a software engineer on the ShowMe team, I work across the web stack —
+            building and maintaining the frontend interfaces, backend services, and
+            integrations that power this AI in-app assistant. From the user-facing
+            widget to the platform that enables teams to configure and deploy contextual
+            guidance, my focus is on reliable, performant web technology that scales
+            with real users.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section experience" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-label reveal">Experience</div>
+        <h2 id="experience-heading" class="section-title reveal">Where I've been building</h2>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <time class="timeline-date">Present</time>
+              <h3>Software Engineer — Solving.AI</h3>
+              <p class="timeline-company">ShowMe · AI In-App Assistant</p>
+              <p>
+                Developing web applications for ShowMe, an AI-powered copilot that embeds
+                directly into SaaS products. Building React frontends, Node.js services,
+                and integrations that enable contextual onboarding, in-app guidance,
+                and real-time user support at scale.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item reveal" data-delay="150">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <time class="timeline-date">4+ Years</time>
+              <h3>Software Engineer — Web Technologies</h3>
+              <p class="timeline-company">Full-Stack Development</p>
+              <p>
+                Over four years of professional experience building web applications
+                with JavaScript, React, and Node.js. Delivering features end-to-end —
+                from UI components and state management to API design and deployment.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-content">
+            <div class="section-label">Contact</div>
+            <h2 id="contact-heading" class="section-title">Let's build something together</h2>
+            <p>
+              I'm open to discussing new opportunities, collaborations, or interesting
+              projects in web development. Feel free to reach out.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:francisco@solving.ai" class="contact-link">
+              <span class="contact-link-label">Email</span>
+              <span class="contact-link-value">francisco@solving.ai</span>
+            </a>
+            <a href="https://github.com/francisco-solving-ai" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="contact-link-label">GitHub</span>
+              <span class="contact-link-value">francisco-solving-ai ↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/francisco-javier-pautt-guzman-software-developer" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="contact-link-label">LinkedIn</span>
+              <span class="contact-link-value">Francisco Pautt Guzmán ↗</span>
+            </a>
+            <a href="https://www.solving.ai/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="contact-link-label">Company</span>
+              <span class="contact-link-value">Solving.AI ↗</span>
+            </a>
+            <a href="https://showme.solving.ai/showme" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="contact-link-label">Product</span>
+              <span class="contact-link-value">ShowMe ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Francisco Pautt Guzmán. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#top" class="back-to-top" aria-label="Back to top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
